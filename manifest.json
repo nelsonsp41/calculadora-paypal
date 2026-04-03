@@ -1,0 +1,24 @@
+﻿{
+  "name": "Calculadora Paypal BDV",
+  "short_name": "CalcPaypal",
+  "description": "Calcula comisiones PayPal 4.5% y Banco de Venezuela 2.5% para pagos en USD con tarjeta electrónica",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#003087",
+  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
